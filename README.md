@@ -4,7 +4,7 @@
 
 ## Étudiante
 **TEBRI Safia**  
-Master 1 Big Data Analytics  
+Master 2 Big Data Analytics  
 Année universitaire : **2025/2026**
 
 ## Encadrante
